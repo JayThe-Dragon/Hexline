@@ -14,17 +14,6 @@ void nonImplemented(){
 }
 
 
-
-
-
-
-/////////////////////////////////
-//                             //
-//         Patterns            //  
-//                             //
-/////////////////////////////////
-
-
 double NumericalRfln(int mult){
     string input;
     string check = "aqwed";
