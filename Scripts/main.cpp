@@ -21,6 +21,7 @@
 #include <Pattern.h>
 #include <hexPatterns.h>
 #include <helper.h>
+#include "ascii_art.h"
 
 #define _USE_MATH_DEFINES
 
@@ -67,6 +68,7 @@ void evalString(string input, bool metaEval){
 int main() {    
 
     string input;
+    cout << hexxyTitle;
     cout << "Hexline for the Command line!\n";
     cout << "use Charon to exit, Use <Pattern> Help for help\n";
     while (true) {

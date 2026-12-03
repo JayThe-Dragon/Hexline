@@ -11,6 +11,14 @@ target_include_directories(HexLine PUBLIC "Patterns/")
 target_include_directories(HexLine PUBLIC "Classes/")
 target_include_directories(HexLine PUBLIC "Scripts/Include")
 
+file(READ "${CMAKE_CURRENT_SOURCE_DIR}/Ascii/hexxy.txt" ASCII_ART_CONTENT)
+configure_file(
+  "${CMAKE_CURRENT_SOURCE_DIR}/Scripts/Include/ascii_art.h.in"
+  "${CMAKE_CURRENT_BINARY_DIR}/generated/ascii_art.h"
+  @ONLY
+)
+
+target_include_directories(HexLine PRIVATE "${CMAKE_CURRENT_BINARY_DIR}/generated")
 
 target_sources(HexLine
   PRIVATE

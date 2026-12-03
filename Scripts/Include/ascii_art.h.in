@@ -1,0 +1,6 @@
+#pragma once
+#include <string_view>
+
+inline constexpr std::string_view hexxyTitle = R"ASCII(
+@ASCII_ART_CONTENT@
+)ASCII";
